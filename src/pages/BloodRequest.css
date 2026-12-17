@@ -1,0 +1,333 @@
+
+.blood-request-page {
+    width: 100%;
+    min-height: 600px;
+    padding: 55px 7% 65px;
+    background: #f8f9fc;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Heading */
+
+.request-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.request-badge {
+    display: inline-block;
+    background: #fff0f1;
+    color: #c51e3a;
+    padding: 9px 19px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.request-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 44px;
+    color: #111827;
+    margin: 25px 0 20px;
+}
+
+.request-heading p {
+    color: #718096;
+    font-size: 15px;
+}
+
+.post-request-btn,
+.help-btn {
+    background: #c51e3a;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.post-request-btn:hover,
+.help-btn:hover {
+    background: #a91530;
+}
+
+/* Filters */
+
+.request-filters {
+    display: flex;
+    gap: 22px;
+    margin: 45px 0 33px;
+}
+
+.request-filters select {
+    width: 200px;
+    height: 50px;
+    padding: 0 20px;
+    border: 1.5px solid #dfe3e6;
+    border-radius: 12px;
+    background: white;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+/* Request Cards */
+
+.request-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.request-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-left: 6px solid #c51e3a;
+    border-radius: 23px;
+    padding: 30px;
+    min-height: 180px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.035);
+}
+
+.request-card.urgent {
+    border-left-color: #e58b00;
+}
+
+.request-card.normal {
+    border-left-color: #16a34a;
+}
+
+/* Blood Group */
+
+.blood-group-box {
+    width: 100px;
+    height: 100px;
+    min-width: 100px;
+    background: #fff1f2;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.blood-group-box h2 {
+    font-family: Georgia, serif;
+    color: #b91c3c;
+    font-size: 35px;
+}
+
+.blood-group-box span {
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+/* Request Details */
+
+.request-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.request-details h3 {
+    font-size: 15px;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.request-location {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.request-location i {
+    color: #d32b40;
+    margin-right: 7px;
+}
+
+.request-tags {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.urgency-tag,
+.request-status {
+    padding: 7px 15px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.urgency-tag {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f1f5f9;
+}
+
+.urgency-tag.critical {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.urgency-tag.urgent {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.urgency-tag.normal {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.status-dot {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.request-status {
+    background: #f1f5f9;
+    color: #374151;
+}
+
+/* Help Button */
+
+.help-btn {
+    white-space: nowrap;
+    padding: 12px 20px;
+}
+
+.no-requests {
+    text-align: center;
+    padding: 50px;
+    color: #718096;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    .blood-request-page {
+        padding: 45px 5%;
+    }
+
+    .request-heading h1 {
+        font-size: 44px;
+    }
+
+    .request-card {
+        gap: 20px;
+        padding: 25px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .blood-request-page {
+        padding: 35px 5%;
+    }
+
+    .request-heading {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .request-heading h1 {
+        font-size: 36px;
+        margin: 20px 0 15px;
+    }
+
+    .request-heading p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .post-request-btn {
+        align-self: flex-start;
+        padding: 14px 22px;
+    }
+
+    .request-filters {
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 30px 0;
+    }
+
+    .request-filters select {
+        flex: 1;
+        min-width: 140px;
+        width: auto;
+        height: 52px;
+        font-size: 14px;
+    }
+
+    .request-card {
+        display: grid;
+        grid-template-columns: 75px 1fr;
+        gap: 15px;
+        padding: 20px 15px;
+        border-radius: 17px;
+    }
+
+    .blood-group-box {
+        width: 75px;
+        height: 80px;
+        min-width: 75px;
+    }
+
+    .blood-group-box h2 {
+        font-size: 30px;
+    }
+
+    .request-details h3 {
+        font-size: 16px;
+    }
+
+    .request-location {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .urgency-tag,
+    .request-status {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .help-btn {
+        grid-column: 1 / -1;
+        justify-self: end;
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 400px) {
+    .request-heading h1 {
+        font-size: 31px;
+    }
+
+    .request-card {
+        gap: 10px;
+        padding: 15px 10px;
+    }
+
+    .request-location {
+        font-size: 12px;
+    }
+}

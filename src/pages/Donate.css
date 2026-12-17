@@ -1,0 +1,486 @@
+
+/* DONATE PAGE */
+
+.donate-page {
+    width: 100%;
+    min-height: 90vh;
+    background: #f8f9fc;
+    padding: 55px 5% 65px;
+    font-family: 'Poppins', sans-serif;
+    color: #111827;
+}
+
+/* Heading */
+
+.donate-heading {
+    max-width: 1000px;
+    margin: 0 auto 40px;
+}
+
+.donate-badge {
+    display: inline-block;
+    background: #fff0f1;
+    color: #c51e3a;
+    padding: 9px 19px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.donate-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 25px 0 22px;
+    color: #111827;
+}
+
+.donate-heading p {
+    font-size: 16px;
+    color: #718096;
+    line-height: 1.7;
+}
+
+/* Main Layout */
+
+.donate-layout {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.65fr 1fr;
+    gap: 42px;
+    align-items: start;
+}
+
+/* Form Card */
+
+.donate-form-card,
+.eligibility-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 27px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.04);
+}
+
+.donate-form-card {
+    padding: 36px;
+}
+
+/* Progress */
+
+.step-progress {
+    display: flex;
+    align-items: center;
+    margin-bottom: 48px;
+    gap: 12px;
+}
+
+.progress-item {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+}
+
+.step-circle {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 50%;
+    background: #e5e7eb;
+    color: #89909c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.step-circle.active {
+    background: #c51e3a;
+    color: white;
+}
+
+.step-line {
+    height: 3px;
+    flex: 1;
+    margin-left: 12px;
+    background: #e5e7eb;
+}
+
+.step-line.active {
+    background: #c51e3a;
+}
+
+.step-progress > span {
+    white-space: nowrap;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Form */
+
+.form-step h2 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 35px;
+    color: #111827;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label,
+.health-question label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.form-group input,
+.form-group select,
+.health-question select {
+    width: 100%;
+    height: 50px;
+    padding: 0 17px;
+    border: 1.5px solid #dfe3e6;
+    border-radius: 12px;
+    outline: none;
+    background: white;
+    color: #1f2937;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.health-question select:focus {
+    border-color: #c51e3a;
+    box-shadow: 0 0 0 3px rgba(197, 30, 58, 0.08);
+}
+
+.form-group input::placeholder {
+    color: #9ca3af;
+}
+
+/* Form Buttons */
+
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 45px;
+}
+
+.next-btn,
+.previous-btn {
+    min-height: 50px;
+    padding: 0 30px;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.next-btn {
+    background: #c51e3a;
+    color: white;
+}
+
+.next-btn:hover {
+    background: #a91530;
+}
+
+.previous-btn {
+    background: #f1f2f5;
+    color: #374151;
+}
+
+.previous-btn:hover {
+    background: #e5e7eb;
+}
+
+/* Sidebar */
+
+.donate-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.eligibility-card {
+    padding: 32px;
+}
+
+.eligibility-card h2 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 27px;
+}
+
+.eligibility-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.eligibility-card li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #374151;
+}
+
+.check,
+.cross {
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.3;
+    flex-shrink: 0;
+}
+
+.check {
+    color: #16a34a;
+}
+
+.cross {
+    color: #dc2626;
+}
+
+.eligibility-note {
+    color: #718096;
+    font-size: 10px;
+    line-height: 1.6;
+    margin-top: 22px;
+}
+
+/* Did You Know Card */
+
+.donate-fact-card {
+    background: #c51e3a;
+    padding: 32px;
+    border-radius: 25px;
+    color: white;
+}
+
+.donate-fact-card i {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.donate-fact-card h2 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.donate-fact-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #fff0f2;
+}
+
+/* Health Step */
+
+.health-description {
+    color: #718096;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.health-question {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.health-note {
+    margin-top: 25px;
+    padding: 18px;
+    background: #fff0f1;
+    border-radius: 12px;
+    color: #8d2639;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    .donate-page {
+        padding: 45px 4%;
+    }
+
+    .donate-layout {
+        grid-template-columns: 1.4fr 1fr;
+        gap: 22px;
+    }
+
+    .donate-form-card,
+    .eligibility-card {
+        padding: 25px;
+    }
+
+    .donate-heading h1 {
+        font-size: 42px;
+    }
+
+    .step-progress {
+        gap: 7px;
+    }
+
+    .step-circle {
+        width: 39px;
+        height: 39px;
+        min-width: 39px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .donate-page {
+        padding: 35px 5%;
+    }
+
+    .donate-heading {
+        margin-bottom: 30px;
+    }
+
+    .donate-heading h1 {
+        font-size: 34px;
+        margin: 20px 0 12px;
+    }
+
+    .donate-heading p {
+        font-size: 15px;
+    }
+
+    .donate-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .donate-form-card {
+        padding: 22px 17px;
+        border-radius: 19px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .form-group input,
+    .form-group select,
+    .health-question select {
+        height: 54px;
+        font-size: 14px;
+    }
+
+    .form-step h2 {
+        font-size: 24px;
+        margin-bottom: 27px;
+    }
+
+    .step-progress {
+        margin-bottom: 35px;
+    }
+
+    .step-progress > span {
+        font-size: 12px;
+    }
+
+    .step-circle {
+        width: 35px;
+        height: 35px;
+        min-width: 35px;
+        font-size: 14px;
+    }
+
+    .step-line {
+        margin-left: 7px;
+    }
+
+    .form-buttons {
+        margin-top: 32px;
+        flex-wrap: wrap;
+    }
+
+    .next-btn,
+    .previous-btn {
+        min-height: 52px;
+        padding: 0 20px;
+        font-size: 14px;
+    }
+
+    .eligibility-card,
+    .donate-fact-card {
+        padding: 25px 22px;
+        border-radius: 19px;
+    }
+
+    .eligibility-card h2,
+    .donate-fact-card h2 {
+        font-size: 22px;
+    }
+
+    .eligibility-card li {
+        font-size: 14px;
+    }
+
+    .donate-fact-card p {
+        font-size: 14px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+    .donate-heading h1 {
+        font-size: 29px;
+    }
+
+    .step-progress {
+        gap: 5px;
+    }
+
+    .step-progress > span {
+        font-size: 11px;
+    }
+
+    .step-circle {
+        width: 31px;
+        height: 31px;
+        min-width: 31px;
+    }
+
+    .form-buttons {
+        justify-content: space-between;
+    }
+}
